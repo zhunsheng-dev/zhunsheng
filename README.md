@@ -35,7 +35,7 @@
 
 项目持续更新，开发日志和版本说明发布在爱发电：
 
-**https://ifdian.net/a/quansheng**
+**https://afdian.com/a/zhunsheng**
 
 ## 说明
 
